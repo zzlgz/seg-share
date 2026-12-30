@@ -1,0 +1,57 @@
+name: 缺陷报告
+description: 报告可复现的问题，使用脱敏的最小示例
+title: "[Bug]: "
+labels:
+  - bug
+body:
+  - type: markdown
+    attributes:
+      value: |
+        请只描述问题的实际结果与预期。**不要提交真实内网地址、内部主机名、密钥、令牌、本机绝对路径、账户名或隐私数据。**
+
+        不要在这里报告安全问题。请先阅读仓库的 SECURITY.md，按其中写明的渠道私下报告。
+  - type: textarea
+    id: summary
+    attributes:
+      label: 实际结果与预期
+      description: 发生了什么？期望发生什么？
+      placeholder: 实际：……；预期：……
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: 最少复现步骤
+      description: 使用虚构的占位符，不要上传真实登录材料。
+      placeholder: 1. 进入……，2. 点击……
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: 版本或提交
+      placeholder: 如：尚未发布 / <commit 短哈希> / <版本号>
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: 环境与复现频率
+      description: 写 Windows 版本、相关客户端版本和发生频率；不应包含主机名或网络拓扑。
+      placeholder: Windows 版本：……；客户端：……；频率：……
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: 脱敏后的补充材料
+      description: 可以留空。如有日志，只贴与问题有关的最少片段，去除真实地址、主机名、令牌和本机路径。
+    validations:
+      required: false
+  - type: textarea
+    id: impact
+    attributes:
+      label: 影响与已做的排查
+      description: 可以留空。说明对共享的影响，以及已尝试的检查。
+    validations:
+      required: false

@@ -1,0 +1,42 @@
+name: 功能建议
+description: 描述希望解决的问题或使用场景
+title: "[Feature]: "
+labels:
+  - enhancement
+body:
+  - type: markdown
+    attributes:
+      value: |
+        先说明用的人是谁，再说明场景与建议。**不要在公开建议中附带真实内网地址、内部主机名、密钥、令牌、本机绝对路径或账户名。**
+
+        安全报告请查看仓库的 SECURITY.md，不要发在这个页面。
+  - type: textarea
+    id: problem
+    attributes:
+      label: 要解决的问题
+      description: 在什么场景遇到了什么阻碍？写清自己的任务与用途。
+      placeholder: 当我……时，难以……
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: 建议的做法
+      description: 描述希望怎样使用，不必一开始就写出实现。
+      placeholder: 我希望能够……
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: 已考虑的其他做法与边界
+      description: 可以留空。可以写尝试过的方式、限制，或会影响范围的要求。
+    validations:
+      required: false
+  - type: textarea
+    id: evidence
+    attributes:
+      label: 脱敏后的场景材料
+      description: 可以留空。只附理解和评价建议所需的材料，使用不真实的占位数据。
+    validations:
+      required: false

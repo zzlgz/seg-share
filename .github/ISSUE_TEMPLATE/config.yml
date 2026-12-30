@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: 私下报告漏洞或凭据泄露
+    url: https://github.com/zzlgz/seg-share/security/advisories/new
+    about: 先读 SECURITY.md。需要负责人启用此入口；不可用时不要在公开议题披露细节。
+  - name: 阅读贡献指南与风险分级
+    url: https://github.com/zzlgz/seg-share/blob/HEAD/CONTRIBUTING.md
+    about: 提交代码、测试或高风险改动之前，核对范围、分支、自查及许可要求。

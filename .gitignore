@@ -1,0 +1,23 @@
+# Rust 构建产物
+/target/
+build-cache/
+
+# 发行版与内核目录（不入仓库）
+/release/
+/core/
+/tools/
+
+# 运行日志
+*.log
+
+# 编辑器与本地环境
+/.idea/
+/.vscode/
+.env
+.env.*
+
+# 系统缩略图与交换文件
+Thumbs.db
+Desktop.ini
+*.swp
+*.swo

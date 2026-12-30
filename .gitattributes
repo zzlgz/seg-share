@@ -1,0 +1,11 @@
+# 仓库自己规定换行符，不依赖克隆者的 core.autocrlf 设置。
+# 源码、脚本与文档一律 LF：CI 里的 rustfmt --check 和各平台的 diff 才一致。
+* text=auto eol=lf
+
+# Windows 批处理必须是 CRLF，否则 cmd.exe 解析多行块时会出错。
+*.cmd text eol=crlf
+
+# 可执行文件、压缩包按字节原样存取，不做任何转换。
+*.exe binary
+*.zip binary
+*.dll binary
